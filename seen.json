@@ -4,7 +4,11 @@
       "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump|1012061523",
       "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump|1507608801",
       "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump|6665909136",
-      "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump|98529959"
+      "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump|98529959",
+      "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump|1012061523",
+      "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump|1507608801",
+      "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump|6665909136",
+      "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump|98529959"
     ],
     "breakout": [],
     "watch": [],
@@ -198,12 +202,21 @@
       "pair_created_ts": 1795811964.0,
       "registered_at": 1795943729.9664426,
       "url": "https://dexscreener.com/solana/dknjboh2kngpnumx5bdeakmpx2fypnu57xzfn6c2dre1"
+    },
+    "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump": {
+      "ath": 0.0005801082097421511,
+      "name": "Artcoin",
+      "symbol": "Artcoin",
+      "created_ts": 1795876329.0,
+      "pair_created_ts": 1795876329.0,
+      "registered_at": 1795996704.3736558,
+      "url": "https://dexscreener.com/solana/9wfmv3ijgqrcm7cpgqc4dqvbteqyydqy7sfkpkakkdnv"
     }
   },
-  "ath_cursor": 15,
-  "breakout_cursor": 15,
+  "ath_cursor": 20,
+  "breakout_cursor": 20,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-11-29",
-  "last_apish_fetch_ts": 1795975115.8152044
+  "last_apish_fetch_ts": 1795996703.1823795
 }
