@@ -9,7 +9,7 @@
       "entry_price": 0.005645,
       "entry_time": 1795836519.2213583,
       "day": "2026-11-28",
-      "max_price": 0.00575,
+      "max_price": 0.006124,
       "min_price": 0.005645,
       "snapshots": {
         "1h": {
@@ -21,6 +21,11 @@
           "price": 0.00575,
           "change_percent": 1.860053144375562,
           "recorded_at": 1795868083.778631
+        },
+        "24h": {
+          "price": 0.006124,
+          "change_percent": 8.485385296722757,
+          "recorded_at": 1795943733.825964
         }
       }
     }

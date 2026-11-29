@@ -1,6 +1,11 @@
 {
   "sent": {
-    "ath": [],
+    "ath": [
+      "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump|1012061523",
+      "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump|1507608801",
+      "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump|6665909136",
+      "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump|98529959"
+    ],
     "breakout": [],
     "watch": [],
     "recovery": [],
@@ -184,12 +189,21 @@
       "pair_created_ts": 1795799221.0,
       "registered_at": 1795897134.7458444,
       "url": "https://dexscreener.com/solana/7zzftawgkssbpy3fbhakcipjelf7hwl3ol6fctzemmzd"
+    },
+    "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": {
+      "ath": 0.0015806481025242224,
+      "name": "MoonBoy",
+      "symbol": "MoonBoy",
+      "created_ts": 1795811964.0,
+      "pair_created_ts": 1795811964.0,
+      "registered_at": 1795943729.9664426,
+      "url": "https://dexscreener.com/solana/dknjboh2kngpnumx5bdeakmpx2fypnu57xzfn6c2dre1"
     }
   },
-  "ath_cursor": 5,
-  "breakout_cursor": 5,
+  "ath_cursor": 10,
+  "breakout_cursor": 10,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-11-29",
-  "last_apish_fetch_ts": 1795915591.117059
+  "last_apish_fetch_ts": 1795943728.885199
 }
