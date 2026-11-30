@@ -1,6 +1,11 @@
 {
   "sent": {
-    "ath": [],
+    "ath": [
+      "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump|1012061523",
+      "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump|1507608801",
+      "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump|6665909136",
+      "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump|98529959"
+    ],
     "breakout": [],
     "watch": [],
     "recovery": [],
@@ -66,6 +71,7 @@
       "name": "ni hao cat",
       "symbol": "mihao",
       "created_ts": 1792946595.0,
+      "pair_created_ts": 1792946594.0,
       "registered_at": 1795292801.801536,
       "url": "https://dexscreener.com/solana/ho1asg6wgh1ffxdehrk2f4ggt1hoxo9s5jclmdqeyebz"
     },
@@ -209,10 +215,10 @@
       "url": "https://dexscreener.com/solana/9wfmv3ijgqrcm7cpgqc4dqvbteqyydqy7sfkpkakkdnv"
     }
   },
-  "ath_cursor": 5,
-  "breakout_cursor": 5,
+  "ath_cursor": 10,
+  "breakout_cursor": 10,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-11-30",
-  "last_apish_fetch_ts": 1796025298.7280953
+  "last_apish_fetch_ts": 1796072050.2549434
 }
