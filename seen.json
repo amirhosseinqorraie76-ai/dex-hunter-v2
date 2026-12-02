@@ -5,7 +5,12 @@
     "watch": [],
     "recovery": [],
     "strong": [],
-    "ath_reclaim": []
+    "ath_reclaim": [
+      "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM|1012061523",
+      "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM|1507608801",
+      "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM|6665909136",
+      "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM|98529959"
+    ]
   },
   "ath_watch": {
     "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": {
@@ -209,6 +214,6 @@
   "breakout_cursor": 5,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
-  "daily_reset_date": "2026-12-01",
-  "last_apish_fetch_ts": 1796118279.0397518
+  "daily_reset_date": "2026-12-02",
+  "last_apish_fetch_ts": 1796195985.9119163
 }
