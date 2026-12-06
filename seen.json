@@ -4,7 +4,11 @@
       "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM|1012061523",
       "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM|1507608801",
       "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM|6665909136",
-      "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM|98529959"
+      "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM|98529959",
+      "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ|1012061523",
+      "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ|1507608801",
+      "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ|6665909136",
+      "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ|98529959"
     ],
     "breakout": [],
     "watch": [],
@@ -208,12 +212,21 @@
       "pair_created_ts": 1795876329.0,
       "registered_at": 1795996704.3736558,
       "url": "https://dexscreener.com/solana/9wfmv3ijgqrcm7cpgqc4dqvbteqyydqy7sfkpkakkdnv"
+    },
+    "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": {
+      "ath": 0.005797186226247616,
+      "name": "Quantum Inu",
+      "symbol": "QI",
+      "created_ts": 1791521287.0,
+      "pair_created_ts": 1791521287.0,
+      "registered_at": 1796583364.2094646,
+      "url": "https://dexscreener.com/solana/cb4gfrgeitfu5qtxfrmiqzsavpwgbd3heor4cs2jfpn"
     }
   },
-  "ath_cursor": 10,
-  "breakout_cursor": 10,
+  "ath_cursor": 15,
+  "breakout_cursor": 15,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-06",
-  "last_apish_fetch_ts": 1796554044.1370609
+  "last_apish_fetch_ts": 1796583362.7653968
 }
