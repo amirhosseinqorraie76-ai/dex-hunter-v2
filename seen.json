@@ -1,6 +1,11 @@
 {
   "sent": {
-    "ath": [],
+    "ath": [
+      "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx|1012061523",
+      "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx|1507608801",
+      "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx|6665909136",
+      "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx|98529959"
+    ],
     "breakout": [],
     "watch": [],
     "recovery": [],
@@ -21,12 +26,10 @@
       "ath": 0.5298210525037761,
       "name": "STONK",
       "symbol": "STONK",
-      "sources": [
-        "GeckoTerminal"
-      ],
-      "url": "https://dexscreener.com/solana/zxtpi4btawx3mgdapoezkmd1hxx8cdecfrqxmwvsclx",
-      "created_ts": 1786531900.0,
-      "registered_at": 1795291635.0079234
+      "created_ts": 1785902293.0,
+      "pair_created_ts": 1785902293.0,
+      "registered_at": 1795291635.0079234,
+      "url": "https://dexscreener.com/solana/zxtpi4btawx3mgdapoezkmd1hxx8cdecfrqxmwvsclx"
     },
     "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": {
       "ath": 0.13074717978094758,
@@ -214,10 +217,10 @@
       "url": "https://dexscreener.com/solana/cb4gfrgeitfu5qtxfrmiqzsavpwgbd3heor4cs2jfpn"
     }
   },
-  "ath_cursor": 5,
-  "breakout_cursor": 5,
+  "ath_cursor": 10,
+  "breakout_cursor": 10,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-07",
-  "last_apish_fetch_ts": 1796605448.4811556
+  "last_apish_fetch_ts": 1796636710.2228494
 }
