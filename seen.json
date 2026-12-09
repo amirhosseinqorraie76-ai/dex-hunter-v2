@@ -1,6 +1,11 @@
 {
   "sent": {
-    "ath": [],
+    "ath": [
+      "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb|1012061523",
+      "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb|1507608801",
+      "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb|6665909136",
+      "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb|98529959"
+    ],
     "breakout": [],
     "watch": [],
     "recovery": [],
@@ -219,12 +224,21 @@
       "pair_created_ts": 1796387450.0,
       "registered_at": 1796685824.1518114,
       "url": "https://dexscreener.com/solana/8j8pni7n269rfdxzywzkdqgdt24tfrz38lbu38oktwwq"
+    },
+    "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb": {
+      "ath": 243.15434589309672,
+      "name": "SpaceX - Backpack Securities",
+      "symbol": "SPCX",
+      "created_ts": 1781279832.0,
+      "pair_created_ts": 1781279832.0,
+      "registered_at": 1796842770.035387,
+      "url": "https://dexscreener.com/solana/fjuby7jjf9dxj9d3r7chpvcnofw2iqxf7f7p3vqx4jza"
     }
   },
-  "ath_cursor": 5,
-  "breakout_cursor": 5,
+  "ath_cursor": 10,
+  "breakout_cursor": 10,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-09",
-  "last_apish_fetch_ts": 1796793035.6153593
+  "last_apish_fetch_ts": 1796842768.7580967
 }
