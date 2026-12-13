@@ -1,10 +1,10 @@
 {
   "sent": {
     "ath": [
-      "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM|1012061523",
-      "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM|1507608801",
-      "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM|6665909136",
-      "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM|98529959"
+      "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP|1012061523",
+      "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP|1507608801",
+      "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP|6665909136",
+      "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP|98529959"
     ],
     "breakout": [],
     "watch": [],
@@ -233,12 +233,21 @@
       "pair_created_ts": 1781279832.0,
       "registered_at": 1796842770.035387,
       "url": "https://dexscreener.com/solana/fjuby7jjf9dxj9d3r7chpvcnofw2iqxf7f7p3vqx4jza"
+    },
+    "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": {
+      "ath": 0.06868227634869112,
+      "name": "Super Inu",
+      "symbol": "SI",
+      "created_ts": 1790005501.0,
+      "pair_created_ts": 1790005501.0,
+      "registered_at": 1797122359.8212755,
+      "url": "https://dexscreener.com/solana/b4vfuruhhzyt8yzbgbv9jiarbvjh1ebmabrnbnnqaxud"
     }
   },
   "ath_cursor": 5,
   "breakout_cursor": 5,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
-  "daily_reset_date": "2026-12-12",
-  "last_apish_fetch_ts": 1797065147.3640575
+  "daily_reset_date": "2026-12-13",
+  "last_apish_fetch_ts": 1797122359.013392
 }
