@@ -4,7 +4,11 @@
       "CatEvkKVmK2fsiVJZ3EzEBuCW8bmNoHKxsXvbBggdebp|1012061523",
       "CatEvkKVmK2fsiVJZ3EzEBuCW8bmNoHKxsXvbBggdebp|1507608801",
       "CatEvkKVmK2fsiVJZ3EzEBuCW8bmNoHKxsXvbBggdebp|6665909136",
-      "CatEvkKVmK2fsiVJZ3EzEBuCW8bmNoHKxsXvbBggdebp|98529959"
+      "CatEvkKVmK2fsiVJZ3EzEBuCW8bmNoHKxsXvbBggdebp|98529959",
+      "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH|1012061523",
+      "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH|1507608801",
+      "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH|6665909136",
+      "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH|98529959"
     ],
     "breakout": [],
     "watch": [],
@@ -251,12 +255,21 @@
       "pair_created_ts": 1788960481.0,
       "registered_at": 1797349971.0709558,
       "url": "https://dexscreener.com/solana/6tgpinsu1mj5tr6c3he8bxcga1jfttx86jgwyoukwrtv"
+    },
+    "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": {
+      "ath": 0.009647599105938149,
+      "name": "Etchy",
+      "symbol": "ETCHY",
+      "created_ts": 1795206934.0,
+      "pair_created_ts": 1791910291.0,
+      "registered_at": 1797445385.876578,
+      "url": "https://dexscreener.com/solana/a17ssu23iadcwlx5ykz7qxpgdlptpcsegfl9dbzjphx2"
     }
   },
-  "ath_cursor": 5,
-  "breakout_cursor": 5,
+  "ath_cursor": 10,
+  "breakout_cursor": 10,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-16",
-  "last_apish_fetch_ts": 1797406606.5164614
+  "last_apish_fetch_ts": 1797445384.9665408
 }
