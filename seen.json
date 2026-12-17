@@ -1,6 +1,11 @@
 {
   "sent": {
-    "ath": [],
+    "ath": [
+      "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump|1012061523",
+      "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump|1507608801",
+      "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump|6665909136",
+      "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump|98529959"
+    ],
     "breakout": [],
     "watch": [],
     "recovery": [],
@@ -255,12 +260,21 @@
       "pair_created_ts": 1791910291.0,
       "registered_at": 1797445385.876578,
       "url": "https://dexscreener.com/solana/a17ssu23iadcwlx5ykz7qxpgdlptpcsegfl9dbzjphx2"
+    },
+    "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": {
+      "ath": 0.0021395168101257887,
+      "name": "DeadManRolln",
+      "symbol": "DMR",
+      "created_ts": 1797361601.0,
+      "pair_created_ts": 1797361601.0,
+      "registered_at": 1797532851.1290357,
+      "url": "https://dexscreener.com/solana/84ur2zfnvubs6cw8wzrgffiuqlioyw7c81nur7ctfsh7"
     }
   },
-  "ath_cursor": 15,
-  "breakout_cursor": 15,
+  "ath_cursor": 20,
+  "breakout_cursor": 20,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-17",
-  "last_apish_fetch_ts": 1797514863.4038312
+  "last_apish_fetch_ts": 1797532849.815701
 }
