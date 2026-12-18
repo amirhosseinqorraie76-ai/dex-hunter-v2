@@ -12,7 +12,11 @@
       "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump|1012061523",
       "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump|1507608801",
       "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump|6665909136",
-      "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump|98529959"
+      "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump|98529959",
+      "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump|1012061523",
+      "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump|1507608801",
+      "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump|6665909136",
+      "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump|98529959"
     ],
     "breakout": [],
     "watch": [],
@@ -295,12 +299,21 @@
       "pair_created_ts": 1796682663.0,
       "registered_at": 1797602761.8811257,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye"
+    },
+    "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": {
+      "ath": 0.000498974549280062,
+      "name": "像素谷",
+      "symbol": "pixel",
+      "created_ts": 1797532950.0,
+      "pair_created_ts": 1797532950.0,
+      "registered_at": 1797633175.2755284,
+      "url": "https://dexscreener.com/solana/hefcgvrxohkzziu2kzl98oqqudbnbkfshsumywmew1xt"
     }
   },
-  "ath_cursor": 20,
-  "breakout_cursor": 20,
+  "ath_cursor": 25,
+  "breakout_cursor": 25,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-18",
-  "last_apish_fetch_ts": 1797619863.0848696
+  "last_apish_fetch_ts": 1797633174.503502
 }
