@@ -5,6 +5,10 @@
       "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4|1507608801",
       "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4|6665909136",
       "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4|98529959",
+      "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump|1012061523",
+      "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump|1507608801",
+      "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump|6665909136",
+      "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump|98529959",
       "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump|1012061523",
       "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump|1507608801",
       "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump|6665909136",
@@ -293,10 +297,10 @@
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye"
     }
   },
-  "ath_cursor": 15,
-  "breakout_cursor": 15,
+  "ath_cursor": 20,
+  "breakout_cursor": 20,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-18",
-  "last_apish_fetch_ts": 1797602761.0738416
+  "last_apish_fetch_ts": 1797619863.0848696
 }
