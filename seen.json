@@ -1,6 +1,11 @@
 {
   "sent": {
-    "ath": [],
+    "ath": [
+      "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump|1012061523",
+      "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump|1507608801",
+      "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump|6665909136",
+      "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump|98529959"
+    ],
     "breakout": [],
     "watch": [],
     "recovery": [],
@@ -264,12 +269,21 @@
       "pair_created_ts": 1797361601.0,
       "registered_at": 1797532851.1290357,
       "url": "https://dexscreener.com/solana/84ur2zfnvubs6cw8wzrgffiuqlioyw7c81nur7ctfsh7"
+    },
+    "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": {
+      "ath": 0.0060727402855917725,
+      "name": "TwoStrangers",
+      "symbol": "TWO",
+      "created_ts": 1796818213.0,
+      "pair_created_ts": 1796818213.0,
+      "registered_at": 1797578299.5281672,
+      "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo"
     }
   },
-  "ath_cursor": 5,
-  "breakout_cursor": 5,
+  "ath_cursor": 10,
+  "breakout_cursor": 10,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-18",
-  "last_apish_fetch_ts": 1797558218.0184028
+  "last_apish_fetch_ts": 1797578299.1723137
 }
