@@ -1,6 +1,11 @@
 {
   "sent": {
-    "ath": [],
+    "ath": [
+      "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump|1012061523",
+      "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump|1507608801",
+      "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump|6665909136",
+      "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump|98529959"
+    ],
     "breakout": [],
     "watch": [],
     "recovery": [],
@@ -266,7 +271,7 @@
       "url": "https://dexscreener.com/solana/84ur2zfnvubs6cw8wzrgffiuqlioyw7c81nur7ctfsh7"
     },
     "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": {
-      "ath": 0.0060727402855917725,
+      "ath": 0.006098022035657781,
       "name": "TwoStrangers",
       "symbol": "TWO",
       "created_ts": 1796818213.0,
@@ -293,10 +298,10 @@
       "url": "https://dexscreener.com/solana/hefcgvrxohkzziu2kzl98oqqudbnbkfshsumywmew1xt"
     }
   },
-  "ath_cursor": 10,
-  "breakout_cursor": 10,
+  "ath_cursor": 15,
+  "breakout_cursor": 15,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-19",
-  "last_apish_fetch_ts": 1797663553.748964
+  "last_apish_fetch_ts": 1797685526.4772208
 }
