@@ -1,11 +1,21 @@
 {
   "sent": {
-    "ath": [],
+    "ath": [
+      "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump|1012061523",
+      "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump|1507608801",
+      "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump|6665909136",
+      "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump|98529959"
+    ],
     "breakout": [],
     "watch": [],
     "recovery": [],
     "strong": [],
-    "ath_reclaim": []
+    "ath_reclaim": [
+      "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH|1012061523",
+      "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH|1507608801",
+      "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH|6665909136",
+      "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH|98529959"
+    ]
   },
   "ath_watch": {
     "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": {
@@ -291,12 +301,21 @@
       "pair_created_ts": 1797532950.0,
       "registered_at": 1797633175.2755284,
       "url": "https://dexscreener.com/solana/hefcgvrxohkzziu2kzl98oqqudbnbkfshsumywmew1xt"
+    },
+    "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": {
+      "ath": 0.0008477495411637761,
+      "name": "Pepe's Christmas",
+      "symbol": "PEPEMAS",
+      "created_ts": 1797603341.0,
+      "pair_created_ts": 1797603341.0,
+      "registered_at": 1797792813.5755,
+      "url": "https://dexscreener.com/solana/adccbcyxpcs8cqjcy4m91fvmixhjvk3fqitz37vsvae4"
     }
   },
-  "ath_cursor": 15,
-  "breakout_cursor": 15,
+  "ath_cursor": 20,
+  "breakout_cursor": 20,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-20",
-  "last_apish_fetch_ts": 1797777677.566945
+  "last_apish_fetch_ts": 1797792812.9918823
 }
