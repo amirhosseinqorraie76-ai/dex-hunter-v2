@@ -1,6 +1,10 @@
 {
   "sent": {
     "ath": [
+      "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump|1012061523",
+      "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump|1507608801",
+      "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump|6665909136",
+      "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump|98529959",
       "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump|1012061523",
       "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump|1507608801",
       "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump|6665909136",
@@ -310,12 +314,21 @@
       "pair_created_ts": 1797603341.0,
       "registered_at": 1797792813.5755,
       "url": "https://dexscreener.com/solana/adccbcyxpcs8cqjcy4m91fvmixhjvk3fqitz37vsvae4"
+    },
+    "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": {
+      "ath": 0.0013694062862560136,
+      "name": "So Did Jesus",
+      "symbol": "Jesus",
+      "created_ts": null,
+      "pair_created_ts": 1796362358.0,
+      "registered_at": 1797804464.25808,
+      "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby"
     }
   },
-  "ath_cursor": 20,
-  "breakout_cursor": 20,
+  "ath_cursor": 25,
+  "breakout_cursor": 25,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-20",
-  "last_apish_fetch_ts": 1797792812.9918823
+  "last_apish_fetch_ts": 1797804463.5147042
 }
