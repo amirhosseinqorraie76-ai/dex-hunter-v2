@@ -1,6 +1,11 @@
 {
   "sent": {
-    "ath": [],
+    "ath": [
+      "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC|1012061523",
+      "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC|1507608801",
+      "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC|6665909136",
+      "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC|98529959"
+    ],
     "breakout": [],
     "watch": [],
     "recovery": [],
@@ -318,12 +323,21 @@
       "pair_created_ts": 1797892508.0,
       "registered_at": 1797981486.958851,
       "url": "https://dexscreener.com/solana/cmsaldspugljnvs8fce3b5dyav66xodsnhjfwr9n2uka"
+    },
+    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": {
+      "ath": 0.005727665413011931,
+      "name": "Solana Classic",
+      "symbol": "SOLC",
+      "created_ts": 1797812908.0,
+      "pair_created_ts": 1797812908.0,
+      "registered_at": 1798022551.223159,
+      "url": "https://dexscreener.com/solana/3eezxpgc5z3ezx1ymqmxyeko96hohke8dxpnqaq9qntc"
     }
   },
-  "ath_cursor": 5,
-  "breakout_cursor": 5,
+  "ath_cursor": 10,
+  "breakout_cursor": 10,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-23",
-  "last_apish_fetch_ts": 1797996378.7159486
+  "last_apish_fetch_ts": 1798022550.7832673
 }
