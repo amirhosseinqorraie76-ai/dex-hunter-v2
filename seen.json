@@ -1,6 +1,11 @@
 {
   "sent": {
-    "ath": [],
+    "ath": [
+      "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump|1012061523",
+      "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump|1507608801",
+      "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump|6665909136",
+      "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump|98529959"
+    ],
     "breakout": [],
     "watch": [],
     "recovery": [],
@@ -336,12 +341,21 @@
       "pair_created_ts": 1798026486.0,
       "registered_at": 1798148419.4069717,
       "url": "https://dexscreener.com/solana/7fzsuelx1r2t6vx8jzhygfg4qh27jfyhru7lehjvebhs"
+    },
+    "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": {
+      "ath": 0.007864269989140615,
+      "name": "DogWifJob",
+      "symbol": "JOB",
+      "created_ts": 1793128408.0,
+      "pair_created_ts": 1793128408.0,
+      "registered_at": 1798214178.4220006,
+      "url": "https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8"
     }
   },
-  "ath_cursor": 10,
-  "breakout_cursor": 10,
+  "ath_cursor": 15,
+  "breakout_cursor": 15,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-25",
-  "last_apish_fetch_ts": 1798187297.7914796
+  "last_apish_fetch_ts": 1798214177.1312017
 }
