@@ -4,7 +4,11 @@
       "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump|1012061523",
       "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump|1507608801",
       "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump|6665909136",
-      "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump|98529959"
+      "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump|98529959",
+      "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump|1012061523",
+      "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump|1507608801",
+      "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump|6665909136",
+      "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump|98529959"
     ],
     "breakout": [],
     "watch": [],
@@ -364,12 +368,21 @@
       "pair_created_ts": 1798216767.0,
       "registered_at": 1798294916.6858914,
       "url": "https://dexscreener.com/solana/hqoce93wzqivud65qcuzkjwtaow1d1herwsswqu4gbfn"
+    },
+    "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump": {
+      "ath": 0.0005871639970989551,
+      "name": "DexData.org",
+      "symbol": "DEXDATA",
+      "created_ts": 1795728307.0,
+      "pair_created_ts": 1795728307.0,
+      "registered_at": 1798324960.8317504,
+      "url": "https://dexscreener.com/solana/6h2yptq4caxcujmyr6b6mkdmlqtzulkzuh25at4thrbz"
     }
   },
-  "ath_cursor": 20,
-  "breakout_cursor": 20,
+  "ath_cursor": 25,
+  "breakout_cursor": 25,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-26",
-  "last_apish_fetch_ts": 1798311563.1191268
+  "last_apish_fetch_ts": 1798324960.0482652
 }
