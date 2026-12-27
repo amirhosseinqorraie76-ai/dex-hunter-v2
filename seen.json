@@ -1,6 +1,11 @@
 {
   "sent": {
-    "ath": [],
+    "ath": [
+      "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump|1012061523",
+      "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump|1507608801",
+      "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump|6665909136",
+      "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump|98529959"
+    ],
     "breakout": [],
     "watch": [],
     "recovery": [],
@@ -370,10 +375,10 @@
       "url": "https://dexscreener.com/solana/6h2yptq4caxcujmyr6b6mkdmlqtzulkzuh25at4thrbz"
     }
   },
-  "ath_cursor": 15,
-  "breakout_cursor": 15,
+  "ath_cursor": 20,
+  "breakout_cursor": 20,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-27",
-  "last_apish_fetch_ts": 1798385953.6108332
+  "last_apish_fetch_ts": 1798401742.1960697
 }
