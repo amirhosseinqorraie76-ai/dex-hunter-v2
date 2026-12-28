@@ -1,6 +1,11 @@
 {
   "sent": {
-    "ath": [],
+    "ath": [
+      "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH|1012061523",
+      "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH|1507608801",
+      "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH|6665909136",
+      "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH|98529959"
+    ],
     "breakout": [],
     "watch": [],
     "recovery": [],
@@ -368,12 +373,21 @@
       "pair_created_ts": 1795728307.0,
       "registered_at": 1798324960.8317504,
       "url": "https://dexscreener.com/solana/6h2yptq4caxcujmyr6b6mkdmlqtzulkzuh25at4thrbz"
+    },
+    "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": {
+      "ath": 209.30260149787418,
+      "name": "Sat Rush",
+      "symbol": "RUSH",
+      "created_ts": 1789061058.0,
+      "pair_created_ts": 1789061058.0,
+      "registered_at": 1798459867.4169385,
+      "url": "https://dexscreener.com/solana/afdizll2m716apcv8gu4azel3jxfpt7wwfgjvwnu3rnm"
     }
   },
-  "ath_cursor": 5,
-  "breakout_cursor": 5,
+  "ath_cursor": 10,
+  "breakout_cursor": 10,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-28",
-  "last_apish_fetch_ts": 1798428332.0716333
+  "last_apish_fetch_ts": 1798459866.3709013
 }
