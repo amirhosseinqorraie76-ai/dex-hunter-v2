@@ -384,10 +384,10 @@
       "url": "https://dexscreener.com/solana/afdizll2m716apcv8gu4azel3jxfpt7wwfgjvwnu3rnm"
     }
   },
-  "ath_cursor": 10,
-  "breakout_cursor": 10,
+  "ath_cursor": 15,
+  "breakout_cursor": 15,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-28",
-  "last_apish_fetch_ts": 1798459866.3709013
+  "last_apish_fetch_ts": 1798497050.6354213
 }
