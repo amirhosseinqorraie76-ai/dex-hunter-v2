@@ -5,6 +5,10 @@
       "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh|1507608801",
       "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh|6665909136",
       "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh|98529959",
+      "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump|1012061523",
+      "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump|1507608801",
+      "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump|6665909136",
+      "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump|98529959",
       "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC|1012061523",
       "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC|1507608801",
       "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC|6665909136",
@@ -399,12 +403,21 @@
       "pair_created_ts": 1798402655.0,
       "registered_at": 1798620041.2350323,
       "url": "https://dexscreener.com/solana/3muadn4xzimwhbuj3ehebrzpukupampf14sk1zwzdjoj"
+    },
+    "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": {
+      "ath": 0.003672473472171958,
+      "name": "Live Until 2027",
+      "symbol": "2027",
+      "created_ts": 1798429428.0,
+      "pair_created_ts": 1798429428.0,
+      "registered_at": 1798669691.779666,
+      "url": "https://dexscreener.com/solana/rd3cuubavp1v43qhggsqunfbpsdnbu8a7iykyvm5cdn"
     }
   },
-  "ath_cursor": 15,
-  "breakout_cursor": 15,
+  "ath_cursor": 20,
+  "breakout_cursor": 20,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-30",
-  "last_apish_fetch_ts": 1798648537.958642
+  "last_apish_fetch_ts": 1798669690.5699954
 }
