@@ -1,11 +1,21 @@
 {
   "sent": {
-    "ath": [],
+    "ath": [
+      "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh|1012061523",
+      "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh|1507608801",
+      "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh|6665909136",
+      "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh|98529959"
+    ],
     "breakout": [],
     "watch": [],
     "recovery": [],
     "strong": [],
-    "ath_reclaim": []
+    "ath_reclaim": [
+      "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4|1012061523",
+      "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4|1507608801",
+      "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4|6665909136",
+      "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4|98529959"
+    ]
   },
   "ath_watch": {
     "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": {
@@ -372,12 +382,21 @@
       "pair_created_ts": 1789061058.0,
       "registered_at": 1798459867.4169385,
       "url": "https://dexscreener.com/solana/afdizll2m716apcv8gu4azel3jxfpt7wwfgjvwnu3rnm"
+    },
+    "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": {
+      "ath": 0.003695182358190113,
+      "name": "Pope Leo XIV Dog",
+      "symbol": "Max",
+      "created_ts": 1798402655.0,
+      "pair_created_ts": 1798402655.0,
+      "registered_at": 1798620041.2350323,
+      "url": "https://dexscreener.com/solana/3muadn4xzimwhbuj3ehebrzpukupampf14sk1zwzdjoj"
     }
   },
-  "ath_cursor": 5,
-  "breakout_cursor": 5,
+  "ath_cursor": 10,
+  "breakout_cursor": 10,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2026-12-30",
-  "last_apish_fetch_ts": 1798594762.1040866
+  "last_apish_fetch_ts": 1798620040.776107
 }
