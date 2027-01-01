@@ -1,6 +1,11 @@
 {
   "sent": {
-    "ath": [],
+    "ath": [
+      "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh|1012061523",
+      "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh|1507608801",
+      "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh|6665909136",
+      "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh|98529959"
+    ],
     "breakout": [],
     "watch": [],
     "recovery": [],
@@ -383,7 +388,7 @@
       "url": "https://dexscreener.com/solana/afdizll2m716apcv8gu4azel3jxfpt7wwfgjvwnu3rnm"
     },
     "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": {
-      "ath": 0.003695182358190113,
+      "ath": 0.004891433728103323,
       "name": "Pope Leo XIV Dog",
       "symbol": "Max",
       "created_ts": 1798402655.0,
@@ -401,10 +406,10 @@
       "url": "https://dexscreener.com/solana/rd3cuubavp1v43qhggsqunfbpsdnbu8a7iykyvm5cdn"
     }
   },
-  "ath_cursor": 5,
-  "breakout_cursor": 5,
+  "ath_cursor": 10,
+  "breakout_cursor": 10,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2027-01-01",
-  "last_apish_fetch_ts": 1798775934.2966738
+  "last_apish_fetch_ts": 1798806858.9913418
 }
