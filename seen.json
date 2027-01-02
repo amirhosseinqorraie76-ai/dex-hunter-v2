@@ -1,6 +1,11 @@
 {
   "sent": {
-    "ath": [],
+    "ath": [
+      "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE|1012061523",
+      "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE|1507608801",
+      "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE|6665909136",
+      "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE|98529959"
+    ],
     "breakout": [],
     "watch": [],
     "recovery": [],
@@ -390,12 +395,21 @@
       "pair_created_ts": 1798429428.0,
       "registered_at": 1798669691.779666,
       "url": "https://dexscreener.com/solana/rd3cuubavp1v43qhggsqunfbpsdnbu8a7iykyvm5cdn"
+    },
+    "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": {
+      "ath": 0.0007133341709116562,
+      "name": "Self Aware Meme",
+      "symbol": "SAM",
+      "created_ts": 1798715896.0,
+      "pair_created_ts": 1798715896.0,
+      "registered_at": 1798904331.440104,
+      "url": "https://dexscreener.com/solana/c2rqlk5rsfwt9wj5vrmmus5ncffaeedt1dttteqh3jwp"
     }
   },
-  "ath_cursor": 10,
-  "breakout_cursor": 10,
+  "ath_cursor": 15,
+  "breakout_cursor": 15,
   "buy_cursor": 0,
   "telegram_update_offset": 435217157,
   "daily_reset_date": "2027-01-02",
-  "last_apish_fetch_ts": 1798878296.1771176
+  "last_apish_fetch_ts": 1798904330.6543148
 }
